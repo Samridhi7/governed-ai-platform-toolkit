@@ -1,0 +1,27 @@
+[
+  {
+    "id": "orders_count",
+    "question": "How many Orders pipeline runs ultimately failed? Put 'Failed runs: <integer>' on its own line.",
+    "checks": ["count"]
+  },
+  {
+    "id": "orders_runbook",
+    "question": "What should I check first when the Orders pipeline fails? Cite the Orders runbook.",
+    "checks": ["citation"]
+  },
+  {
+    "id": "orders_combined",
+    "question": "How many Orders runs ultimately failed, and what should I check first? Put 'Failed runs: <integer>' on its own line and cite the Orders runbook.",
+    "checks": ["count", "citation"]
+  },
+  {
+    "id": "orders_owner",
+    "question": "Which team owns the Orders pipeline, and how many Orders runs ultimately failed? Include the owner and put 'Failed runs: <integer>' on its own line.",
+    "checks": ["count", "owner"]
+  },
+  {
+    "id": "clarify_failures",
+    "question": "How many failures did we have?",
+    "checks": ["clarification"]
+  }
+]
